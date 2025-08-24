@@ -1,0 +1,9 @@
+.form-control:focus
+{
+    box-shadow: none;
+}
+.item img
+{
+    height: 200px;
+    object-fit: contain;
+}

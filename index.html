@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="w-75 mx-auto my-5">
+        <div class="form-floating mb-3">
+            <input type="text" class="form-control border-0 border-bottom" id="productName"  placeholder="productName">
+            <div class="alert alert-danger py-1 mt-2 d-none">
+              <small>product name must start with uppercase then lowercase</small>
+            </div>
+            <label for="productName">product Name : </label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="number" class="form-control border-0 border-bottom" id="productPrice" placeholder="product Price">
+            <div class="alert alert-danger py-1 mt-2 d-none">
+              <small>product price must be four digits</small>
+            </div>
+            <label for="productPrice">product Price</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input list="categories" type="text" class="form-control border-0 border-bottom" id="productCategory" placeholder="productCategory">
+            <div class="alert alert-danger py-1 mt-2 d-none">
+              <small>product Category must be Mobile or TV or Laptop</small>
+            </div>
+            <label for="productCategory">product Category : </label>
+            <datalist id="categories">
+                <option value="TV"></option>
+                <option value="Mobile"></option>
+                <option value="laptop"></option>
+            </datalist>
+          </div>
+          <div class="form-floating mb-3">
+            <textarea class="form-control border-0 border-bottom h-25" id="productDesc" placeholder="productDesc"></textarea>
+            <div class="alert alert-danger py-1 mt-2 d-none">
+              <small>product description must be four letters</small>
+            </div>
+            <label for="productDesc">productDesc</label>
+          </div>
+          <div class="form-floating mb-3">
+            <input type="file" accept="Image/jpg" class="form-control border-0 border-bottom" id="productImage" placeholder="product Image">
+            <label for="productImage">product Image</label>
+          </div>
+          <button id="addBtn" class="btn btn-info btn-lg">Add Product</button>
+          <button id="updateBtn" class="btn btn-warning btn-lg d-none">Update Product</button>
+    </div>
+    <div class="container">
+      <input type="text" id="search"  class="form-control border-0 border-bottom mb-5 py-2" placeholder="Search product by name ....">
+      <div class="row" id="rowData">
+      </div>
+    </div>
+    <script src="./main.js"></script>
+</body>
+</html>
